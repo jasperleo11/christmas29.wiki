@@ -44,7 +44,7 @@ Christmas is meant to be a time of fun, laughter and joy, but it is not sad that
 
 Short Christmas Messages For Cards
 
-Ahhh, it's already Christmas. Make your Christmas gift even more special by adding a romantic and brief wish. Christmas messages do not have much time. Just be sure to greet your loved ones by sending them a Christmas message that will touch their hearts and spread the joy and happiness of Christmas. Sometimes the best Christmas gift is the one that says with words instead of things. What else if you give them both? Below you will find short, free Christmas messages that you can add to your Christmas cards and printable gift tags.
+Ahhh, it's already Christmas. Make your Christmas gift even more special by adding a romantic and brief wish. Christmas messages do not have much time. Just be sure to greet your loved ones by sending them a [Christmas messages](https://www.christmas29.com/christmas-wishes/top-collection-christmas-wishes-parents.html) that will touch their hearts and spread the joy and happiness of Christmas. Sometimes the best Christmas gift is the one that says with words instead of things. What else if you give them both? Below you will find short, free Christmas messages that you can add to your Christmas cards and printable gift tags.
 
         Christmas is here
         Time to have fun and cheer
